@@ -1,0 +1,23 @@
+<div class="card" style="max-width:720px;margin:2rem auto;text-align:center">
+  <h2 style="margin-top:0">Дамбел-спінер</h2>
+  <p class="kicker" style="margin:.2rem 0 1rem">Натисніть, щоб закрутити</p>
+
+  <div class="dumbbell"
+       [class.spin]="spinning"
+       (click)="toggle()"
+       (keyup.enter)="toggle()"
+       tabindex="0"
+       role="button"
+       [attr.aria-pressed]="spinning"
+       aria-label="Toggle spin">
+    <div class="dumbbell-inner">
+      <div class="plate left"></div>
+      <div class="bar"></div>
+      <div class="plate right"></div>
+    </div>
+  </div>
+
+  <div style="margin-top:1rem;color:var(--muted)">
+    {{ spinning ? 'Крутимо дані…' : 'Клікніть або натисніть Enter' }}
+  </div>
+</div>

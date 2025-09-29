@@ -1,0 +1,39 @@
+<div class="card" style="max-width:720px; margin: 0 auto;">
+  <h2>Новий матч</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div class="grid grid-2">
+      <div>
+        <label>Домашня команда</label>
+        <input formControlName="homeTeam" placeholder="Kyiv Falcons">
+        <div class="error" *ngIf="form.controls.homeTeam.touched && form.controls.homeTeam.invalid">Обов'язково, мін. 2</div>
+      </div>
+      <div>
+        <label>Гостьова команда</label>
+        <input formControlName="awayTeam" placeholder="Lviv Lions">
+        <div class="error" *ngIf="form.controls.awayTeam.touched && form.controls.awayTeam.invalid">Обов'язково, мін. 2</div>
+      </div>
+      <div>
+        <label>Дата</label>
+        <input type="date" formControlName="date">
+        <div class="error" *ngIf="form.controls.date.touched && form.controls.date.invalid">Оберіть дату</div>
+      </div>
+      <div>
+        <label>Локація</label>
+        <input formControlName="location" placeholder="Kyiv Arena">
+        <div class="error" *ngIf="form.controls.location.touched && form.controls.location.invalid">Обов'язково, мін. 2</div>
+      </div>
+      <div>
+        <label>Рахунок (опц.)</label>
+        <input formControlName="score" placeholder="2:1">
+      </div>
+      <div>
+        <label>Опис (опц.)</label>
+        <textarea formControlName="description" rows="3"></textarea>
+      </div>
+    </div>
+    <div style="margin-top: 1rem;">
+      <button type="submit" [disabled]="form.invalid">Створити</button>
+      <span class="error" *ngIf="error" style="margin-left:1rem">{{error}}</span>
+    </div>
+  </form>
+</div>

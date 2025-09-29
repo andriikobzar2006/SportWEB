@@ -1,0 +1,29 @@
+<div class="hero card">
+  <img src="assets/logo.svg" alt="logo"/>
+  <div>
+    <div class="kicker">Розклад матчів</div>
+    <h2 style="margin:.2rem 0 .4rem">Вітання в SportHub</h2>
+    <div style="color:var(--muted)">Шукайте улюблені команди, переглядайте деталі, додавайте нові матчі.</div>
+  </div>
+</div>
+
+<div class="card">
+  <label>Пошук (команда/локація)</label>
+  <input [formControl]="query" placeholder="Почніть вводити...">
+</div>
+
+<div class="list">
+  <a class="card tile" *ngFor="let m of (filtered$|async)?.items | teamFilter:(filtered$|async)?.q; trackBy: trackById"
+     [routerLink]="['/matches', m.id]" [appHighlightToday]="m.date">
+    <div style="display:flex;justify-content:space-between;gap:1rem;align-items:center;">
+      <div>
+        <div class="kicker">{{m.location}}</div>
+        <div style="font-size:1.1rem"><strong>{{m.homeTeam}}</strong> — <strong>{{m.awayTeam}}</strong></div>
+      </div>
+      <div style="text-align:right">
+        <div class="badge">{{m.date}}</div>
+        <div class="badge" *ngIf="m.score" style="margin-top:.4rem">{{m.score}}</div>
+      </div>
+    </div>
+  </a>
+</div>

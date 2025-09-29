@@ -1,0 +1,25 @@
+<header class="header-blur">
+  <div class="container" style="display:flex;align-items:center;gap:.8rem;">
+    <img src="assets/logo.svg" alt="logo" width="28" height="28" style="border-radius:8px;"/>
+    <a routerLink="/" routerLinkActive="router-link-active"><strong>SportHub</strong></a>
+    <nav style="display:flex;gap:1rem;margin-left:auto;align-items:center;">
+      <a routerLink="/" routerLinkActive="router-link-active">Home</a>
+      <a routerLink="/create" routerLinkActive="router-link-active">Create</a>
+      <a routerLink="/spinner" routerLinkActive="router-link-active">Spinner</a>
+      <a routerLink="/about" routerLinkActive="router-link-active">About</a>
+      <a *ngIf="!(user$|async); else authed" routerLink="/login" routerLinkActive="router-link-active" class="btn" style="padding:.45rem .8rem;">Login</a>
+      <ng-template #authed>
+        <button class="btn" style="background:transparent;color:var(--primary);box-shadow:none" (click)="logout()">Logout</button>
+      </ng-template>
+    </nav>
+  </div>
+</header>
+<main class="container fade-in">
+  <router-outlet></router-outlet>
+</main>
+<footer>
+  <div class="footer-inner">
+    <span>© {{ year }} SportHub · Тема: Спорт</span>
+    <span>Angular · RxJS · JSON Server</span>
+  </div>
+</footer>

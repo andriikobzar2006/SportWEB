@@ -1,0 +1,219 @@
+{
+  "users": [
+    {
+      "email": "user@sporthub.dev",
+      "password": "password",
+      "id": 1,
+      "name": "Demo User"
+    },
+    {
+      "email": "user1@sporthub.dev",
+      "password": "$2a$10$28IxZbAUy80jyT3SwyNzIuSg9cJtU0mHU1ZDI92YwlAk9Xe.0Iw3u",
+      "name": "user1",
+      "id": 2
+    },
+    {
+      "email": "user2@sporthub.dev",
+      "password": "$2a$10$dmD8YENiHBHUoff0k4gLtuIXn72spRe8CX0BGlOdtq/RdGhC0Lm76",
+      "name": "user2",
+      "id": 3
+    },
+    {
+      "email": "user3@sporthub.dev",
+      "password": "$2a$10$rj9Tq9t3OMdJIwQd/2KsouieJLjlANabT1MiND1uAvNNuOgogtPfK",
+      "name": "user3",
+      "id": 4
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "homeTeam": "Kyiv Falcons",
+      "awayTeam": "Lviv Lions",
+      "date": "2025-09-28",
+      "location": "Kyiv Arena",
+      "score": "2:1",
+      "description": "Дербі зі складною розв'язкою.",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "homeTeam": "Odesa Waves",
+      "awayTeam": "Kharkiv Bulls",
+      "date": "2025-10-01",
+      "location": "Odesa Stadium",
+      "score": "",
+      "description": "Старт сезону. Нові склади команд.",
+      "userId": 1
+    },
+    {
+      "id": 3,
+      "homeTeam": "Dnipro Eagles",
+      "awayTeam": "Poltava Panthers",
+      "date": "2025-09-24",
+      "location": "Dnipro Park",
+      "score": "1:1",
+      "description": "Жорстка боротьба в центрі поля.",
+      "userId": 1
+    },
+    {
+      "id": 4,
+      "homeTeam": "Vinnytsia Wolves",
+      "awayTeam": "Zaporizhzhia Sharks",
+      "date": "2025-09-25",
+      "location": "Vinnytsia Arena",
+      "score": "0:2",
+      "description": "Технічний футбол і багато пасів.",
+      "userId": 1
+    },
+    {
+      "id": 5,
+      "homeTeam": "Chernihiv Hawks",
+      "awayTeam": "Uzhhorod Titans",
+      "date": "2025-09-26",
+      "location": "Chernihiv Stadium",
+      "score": "3:0",
+      "description": "Чистий хет-трик від форварда.",
+      "userId": 1
+    },
+    {
+      "id": 6,
+      "homeTeam": "Sumy Foxes",
+      "awayTeam": "Ivano-Frankivsk Bears",
+      "date": "2025-09-27",
+      "location": "Sumy Stadium",
+      "score": "",
+      "description": "Гра під дощем, складні умови.",
+      "userId": 1
+    },
+    {
+      "id": 7,
+      "homeTeam": "Kyiv Falcons",
+      "awayTeam": "Kharkiv Bulls",
+      "date": "2025-09-28",
+      "location": "Kyiv Arena",
+      "score": "",
+      "description": "Оборона відіграла на нуль.",
+      "userId": 1
+    },
+    {
+      "id": 8,
+      "homeTeam": "Lviv Lions",
+      "awayTeam": "Dnipro Eagles",
+      "date": "2025-09-29",
+      "location": "Lviv Stadium",
+      "score": "",
+      "description": "Дебют молодого воротаря.",
+      "userId": 1
+    },
+    {
+      "id": 9,
+      "homeTeam": "Odesa Waves",
+      "awayTeam": "Poltava Panthers",
+      "date": "2025-09-30",
+      "location": "Odesa Stadium",
+      "score": "",
+      "description": "Швидкий гол на 3-й хвилині.",
+      "userId": 1
+    },
+    {
+      "id": 10,
+      "homeTeam": "Zaporizhzhia Sharks",
+      "awayTeam": "Chernihiv Hawks",
+      "date": "2025-10-01",
+      "location": "Zaporizhzhia Arena",
+      "score": "",
+      "description": "Напружений матч із камбеком у другому таймі.",
+      "userId": 1
+    },
+    {
+      "id": 11,
+      "homeTeam": "Uzhhorod Titans",
+      "awayTeam": "Vinnytsia Wolves",
+      "date": "2025-10-02",
+      "location": "Uzhhorod Arena",
+      "score": "",
+      "description": "Перемога на останніх хвилинах.",
+      "userId": 1
+    },
+    {
+      "id": 12,
+      "homeTeam": "Ivano-Frankivsk Bears",
+      "awayTeam": "Sumy Foxes",
+      "date": "2025-10-03",
+      "location": "IFK Arena",
+      "score": "",
+      "description": "Неймовірна серія пенальті.",
+      "userId": 1
+    },
+    {
+      "id": 13,
+      "homeTeam": "Poltava Panthers",
+      "awayTeam": "Kyiv Falcons",
+      "date": "2025-10-04",
+      "location": "Poltava Field",
+      "score": "",
+      "description": "Жорстка боротьба в центрі поля.",
+      "userId": 1
+    },
+    {
+      "id": 14,
+      "homeTeam": "Kharkiv Bulls",
+      "awayTeam": "Lviv Lions",
+      "date": "2025-10-05",
+      "location": "Kharkiv Dome",
+      "score": "",
+      "description": "Технічний футбол і багато пасів.",
+      "userId": 1
+    },
+    {
+      "id": 15,
+      "homeTeam": "Dnipro Eagles",
+      "awayTeam": "Odesa Waves",
+      "date": "2025-10-06",
+      "location": "Dnipro Park",
+      "score": "",
+      "description": "Оборона відіграла на нуль.",
+      "userId": 1
+    },
+    {
+      "id": 16,
+      "homeTeam": "Vinnytsia Wolves",
+      "awayTeam": "Chernihiv Hawks",
+      "date": "2025-10-07",
+      "location": "Vinnytsia Arena",
+      "score": "",
+      "description": "Швидкий гол на 3-й хвилині.",
+      "userId": 1
+    },
+    {
+      "id": 17,
+      "homeTeam": "Sumy Foxes",
+      "awayTeam": "Zaporizhzhia Sharks",
+      "date": "2025-10-08",
+      "location": "Sumy Stadium",
+      "score": "",
+      "description": "Перемога на останніх хвилинах.",
+      "userId": 1
+    },
+    {
+      "id": 18,
+      "homeTeam": "Ivano-Frankivsk Bears",
+      "awayTeam": "Uzhhorod Titans",
+      "date": "2025-10-09",
+      "location": "IFK Arena",
+      "score": "",
+      "description": "Неймовірна серія пенальті.",
+      "userId": 1
+    },
+    {
+      "homeTeam": "gfgerjgm",
+      "awayTeam": "greggre",
+      "date": "2025-09-28",
+      "location": "dgwreer",
+      "score": "",
+      "description": "",
+      "id": 19
+    }
+  ]
+}

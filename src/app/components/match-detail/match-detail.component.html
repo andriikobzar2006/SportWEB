@@ -1,0 +1,13 @@
+<div class="card" *ngIf="match$ | async as m">
+  <a routerLink="">&larr; Назад</a>
+  <div class="hero" style="margin-top:1rem">
+    <img src="/assets/logo.svg" alt="logo"/>
+    <div>
+      <div class="kicker">{{m.location}}</div>
+      <h2 style="margin:.2rem 0 .4rem">{{m.homeTeam}} — {{m.awayTeam}}</h2>
+      <div class="badge">{{m.date}}</div>
+    </div>
+  </div>
+  <p *ngIf="m.score"><strong>Рахунок:</strong> {{m.score}}</p>
+  <p *ngIf="m.description">{{m.description}}</p>
+</div>
